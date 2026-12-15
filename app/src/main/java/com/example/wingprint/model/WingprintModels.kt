@@ -96,6 +96,8 @@ data class SpectralFrame(
             highRibbonBins.contentEquals(other.highRibbonBins) &&
             activeSpeciesIds == other.activeSpeciesIds &&
             dominantHz == other.dominantHz &&
+            noiseFloorDb == other.noiseFloorDb &&
+            peakSnrDb == other.peakSnrDb &&
             isolatedSpeciesId == other.isolatedSpeciesId &&
             edgeAiEnabled == other.edgeAiEnabled
     }
@@ -104,6 +106,11 @@ data class SpectralFrame(
         var result = lowBins.contentHashCode()
         result = 31 * result + highRibbonBins.contentHashCode()
         result = 31 * result + activeSpeciesIds.hashCode()
+        result = 31 * result + dominantHz.hashCode()
+        result = 31 * result + noiseFloorDb.hashCode()
+        result = 31 * result + peakSnrDb.hashCode()
+        result = 31 * result + (isolatedSpeciesId?.hashCode() ?: 0)
+        result = 31 * result + edgeAiEnabled.hashCode()
         return result
     }
 }
