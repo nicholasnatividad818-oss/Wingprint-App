@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Wingprint</string>
+    <string name="tagline">Hear the invasion before the canopy shows it.</string>
+    <string name="simulation_banner">Simulation mode · Synthetic acoustics &amp; sample groves</string>
+    <string name="briefing_title">Acoustic Early Warning for Farms</string>
+    <string name="briefing_body">Wingprint models how a mesh of canopy microphones identifies invasive insects by wingbeat frequency—days before leaves or fruit show visible damage.</string>
+    <string name="briefing_disclaimer">All insects, sensor nodes, and detections are simulated locally on-device. Do not use for real pest-control decisions.</string>
+    <string name="briefing_cta">Enter the grove</string>
+    <string name="nav_monitor">Monitor</string>
+    <string name="nav_species">Species</string>
+    <string name="nav_groves">Groves</string>
+    <string name="cd_grove_briefing_art">Twilight orchard and vineyard canopy with acoustic sensor nodes</string>
+    <string name="cd_toggle_audio">Toggle synthesized canopy audio</string>
+    <string name="cd_toggle_edge_ai">Toggle Edge AI filtering and detection</string>
+    <string name="cd_open_briefing">Open simulation briefing</string>
+    <string name="cd_clear_isolation">Clear species isolation</string>
+</resources>
