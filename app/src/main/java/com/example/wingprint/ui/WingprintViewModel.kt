@@ -139,6 +139,8 @@ class WingprintViewModel(application: Application) : AndroidViewModel(applicatio
     }
 
     fun selectNode(nodeId: String) {
+        val grove = WingprintSites.byId[_uiState.value.selectedGroveId] ?: return
+        if (grove.nodes.none { it.id == nodeId }) return
         _uiState.update { it.copy(selectedNodeId = nodeId) }
     }
 
